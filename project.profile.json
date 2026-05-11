@@ -1,0 +1,7 @@
+{
+  "profile": "dashboard-static",
+  "deploy": "local-static",
+  "runtime": "browser",
+  "loop_mode": "artifact",
+  "knowledge_level": "standard"
+}
